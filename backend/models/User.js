@@ -35,7 +35,7 @@ const userSchema = new mongoose.Schema(
     address: {
       city: { type: String, required: true },
     },
-    role: { type: String, default: "user" },
+    //role: { type: String, default: "user" },
   },
   { timestamps: true }
 );
